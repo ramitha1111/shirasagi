@@ -8,6 +8,7 @@
 name: Ruby-3.3
 
 on:
+  workflow_dispatch:
   push:
     branches: [ master, main ]
 
